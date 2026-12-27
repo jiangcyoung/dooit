@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Build
+frontend/dist/
+
+# Database
+backend/dooit.db
+backend/dooit.db-shm
+backend/dooit.db-wal
+
+# OS
+.DS_Store
